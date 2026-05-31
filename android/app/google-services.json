@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "77802624473",
+    "project_id": "findy-66644",
+    "storage_bucket": "findy-66644.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77802624473:android:2d23eb5ba5ea0c63dd75c8",
+        "android_client_info": {
+          "package_name": "com.example.find_ruhi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWJVjfNhoqooT02jSCHr73P8dHRvzhW-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
